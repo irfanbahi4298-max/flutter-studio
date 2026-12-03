@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Flutter Studio</string>
+    <string name="setup_wizard_title">Flutter Studio Setup</string>
+    <string name="setup_wizard_subtitle">Ubuntu 24.04 ARM64 (proot) + developer user + OpenJDK 17, Android SDK &amp; Flutter</string>
+    <string name="welcome_title">Flutter Studio</string>
+    <string name="welcome_subtitle">Native ARM64 Mobile IDE</string>
+    <string name="action_new_project">New Flutter Project</string>
+    <string name="action_open_folder">Open Existing Folder</string>
+    <string name="action_verify_doctor">Verify with flutter doctor</string>
+    <string name="action_skip_setup">Skip &amp; Configure Later</string>
+    <string name="tab_explorer">Explorer</string>
+    <string name="tab_extensions">Pub.dev</string>
+    <string name="tab_terminal">Terminal</string>
+    <string name="tab_run_output">Run Output</string>
+    <string name="tab_problems">Problems</string>
+    <string name="error_invalid_project_name">Project name must be lowercase snake_case (letters, numbers, underscores; start with a letter).</string>
+    <string name="error_invalid_package_name">Organization must be a valid reverse-domain identifier (e.g. com.example).</string>
+</resources>

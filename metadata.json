@@ -1,0 +1,6 @@
+{
+  "name": "Flutter Studio",
+  "description": "Standalone Native Android IDE for Flutter and Dart with embedded Linux toolchain, Sora Editor with TextMate & Dart LSP, Termux terminal, and Wireless ADB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

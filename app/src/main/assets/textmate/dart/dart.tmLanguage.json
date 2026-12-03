@@ -1,0 +1,122 @@
+{
+  "name": "Dart",
+  "scopeName": "source.dart",
+  "fileTypes": ["dart"],
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#annotations" },
+    { "include": "#strings" },
+    { "include": "#keywords" },
+    { "include": "#types" },
+    { "include": "#constants" },
+    { "include": "#numbers" },
+    { "include": "#functions" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.block.documentation.dart",
+          "begin": "/\\*\\*",
+          "end": "\\*/"
+        },
+        {
+          "name": "comment.block.dart",
+          "begin": "/\\*",
+          "end": "\\*/"
+        },
+        {
+          "name": "comment.line.documentation.dart",
+          "match": "///.*$"
+        },
+        {
+          "name": "comment.line.double-slash.dart",
+          "match": "//.*$"
+        }
+      ]
+    },
+    "annotations": {
+      "patterns": [
+        {
+          "name": "storage.type.annotation.dart",
+          "match": "@[A-Za-z_][A-Za-z0-9_]*"
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.triple.dart",
+          "begin": "\"\"\"|'''",
+          "end": "\"\"\"|'''"
+        },
+        {
+          "name": "string.quoted.double.dart",
+          "begin": "\"",
+          "end": "\"",
+          "patterns": [
+            { "name": "constant.character.escape.dart", "match": "\\\\." },
+            { "name": "variable.other.interpolation.dart", "match": "\\$[A-Za-z_][A-Za-z0-9_]*|\\$\\{[^}]*\\}" }
+          ]
+        },
+        {
+          "name": "string.quoted.single.dart",
+          "begin": "'",
+          "end": "'",
+          "patterns": [
+            { "name": "constant.character.escape.dart", "match": "\\\\." },
+            { "name": "variable.other.interpolation.dart", "match": "\\$[A-Za-z_][A-Za-z0-9_]*|\\$\\{[^}]*\\}" }
+          ]
+        }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.dart",
+          "match": "\\b(async|await|break|case|catch|continue|default|do|else|finally|for|if|in|on|rethrow|return|switch|sync|throw|try|while|yield)\\b"
+        },
+        {
+          "name": "keyword.declaration.dart",
+          "match": "\\b(abstract|as|class|const|covariant|deferred|dynamic|enum|export|extends|extension|external|factory|final|get|hide|implements|import|interface|is|late|library|mixin|new|operator|part|required|sealed|set|show|static|super|this|typedef|var|void|with)\\b"
+        }
+      ]
+    },
+    "types": {
+      "patterns": [
+        {
+          "name": "support.type.primitive.dart",
+          "match": "\\b(bool|double|int|num|String|List|Map|Set|Future|Stream|Widget|BuildContext|State|StatelessWidget|StatefulWidget|Key|Color|TextStyle|EdgeInsets|Scaffold|AppBar|MaterialApp|ThemeData|Column|Row|Container|Text|Center|Icon|Icons|ElevatedButton|FloatingActionButton)\\b"
+        },
+        {
+          "name": "entity.name.type.class.dart",
+          "match": "\\b[A-Z][A-Za-z0-9_]*\\b"
+        }
+      ]
+    },
+    "constants": {
+      "patterns": [
+        {
+          "name": "constant.language.dart",
+          "match": "\\b(true|false|null)\\b"
+        }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.dart",
+          "match": "\\b(0x[0-9a-fA-F]+|[0-9]+(\\.[0-9]+)?)\\b"
+        }
+      ]
+    },
+    "functions": {
+      "patterns": [
+        {
+          "name": "entity.name.function.dart",
+          "match": "\\b[a-z_][A-Za-z0-9_]*(?=\\s*\\()"
+        }
+      ]
+    }
+  }
+}
